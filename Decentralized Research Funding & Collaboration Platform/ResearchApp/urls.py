@@ -1,0 +1,32 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path("index.html", views.index, name="index"),
+    path("AdminLogin.html", views.AdminLogin, name="AdminLogin"),	      
+    path("AdminLoginAction", views.AdminLoginAction, name="AdminLoginAction"),
+    path("Register.html", views.Register, name="Register"),
+    path("RegisterAction", views.RegisterAction, name="RegisterAction"),
+    path("ResearchLogin", views.ResearchLogin, name="ResearchLogin"),
+    path("ResearchLoginAction", views.ResearchLoginAction, name="ResearchLoginAction"),
+    path("FundLogin.html", views.FundLogin, name="FundLogin"),
+    path("FundLoginAction", views.FundLoginAction, name="FundLoginAction"),
+    path("SubmitResearch.html", views.SubmitResearch, name="SubmitResearch"),
+    path("ProgressUpdates", views.ProgressUpdates, name="ProgressUpdates"),	    
+    path("SubmitResearchAction", views.SubmitResearchAction, name="SubmitResearchAction"),
+    path("ProgressUpdatesAction", views.ProgressUpdatesAction, name="ProgressUpdatesAction"),
+    path("ApprovalStatus", views.ApprovalStatus, name="ApprovalStatus"),
+    path("ViewFundStatus", views.ViewFundStatus, name="ViewFundStatus"),
+    path("Messaging", views.Messaging, name="Messaging"),	    
+    path("MessagingAction", views.MessagingAction, name="MessagingAction"),
+    path("ApproveReject", views.ApproveReject, name="ApproveReject"),
+    path("ApproveRejectAction", views.ApproveRejectAction, name="ApproveRejectAction"),
+    path("ViewFundings", views.ViewFundings, name="ViewFundings"),
+    path("UpdateProgress", views.UpdateProgress, name="UpdateProgress"),
+    path("SearchResearch", views.SearchResearch, name="SearchResearch"),
+    path("SearchResearchAction", views.SearchResearchAction, name="SearchResearchAction"),
+    path("ReleaseFund", views.ReleaseFund, name="ReleaseFund"),
+    path("ReleaseFundAction", views.ReleaseFundAction, name="ReleaseFundAction"),
+    path("ViewReleaseFunds", views.ViewReleaseFunds, name="ViewReleaseFunds"),	    
+    path("ViewMessage", views.ViewMessage, name="ViewMessage"),               
+]
