@@ -7,10 +7,10 @@ This project is a **Blockchain-powered platform** to connect researchers and fun
 Instead of relying on centralized servers (which can be altered by administrators), all data is stored on the **Ethereum blockchain** using **Solidity smart contracts**.
 The platform is built with:
 
-* **Backend:** Django (Python)
-* **Blockchain:** Ethereum (Truffle, Ganache)
-* **Smart Contracts:** Solidity
-* **Frontend:** HTML/CSS/JS served by Django
+* **Backend:** Django (Python).
+* **Blockchain:** Ethereum (Truffle, Ganache).
+* **Smart Contracts:** Solidity.
+* **Frontend:** HTML/CSS/JS served by Django.
 
 ##  Features
 
